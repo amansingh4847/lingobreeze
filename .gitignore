@@ -1,0 +1,67 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+*.iml
+*.lock
+build/
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# iOS
+ios/.symlinks/
+ios/.generated.xcconfig
+ios/Flutter/Flutter.podspec
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.modulemap
+ios/Flutter/GeneratedPluginRegistrant.*
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+
+# Android
+android/.gradle
+android/.gradle/
+android/app/debug
+android/app/profile
+android/app/release
+android/app/.gradle
+android/build/
+android/local.properties
+android/gradlew
+android/gradlew.bat
+android/gradle/
+local.properties
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node.js Backend
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/dist/
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.pyc
+__pycache__/
+.env
+.env.local
